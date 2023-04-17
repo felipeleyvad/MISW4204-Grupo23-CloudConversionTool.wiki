@@ -1,5 +1,6 @@
 ### Home
 * [Integrantes](https://github.com/felipeleyvad/MISW4204-Grupo23-CloudConversionTool/wiki#integrantes)
+* [Entrega](Entrega)
 ----------
 ### Documentos
 * [Documento de Arquitectura](Documento-de-Arquitectura)
