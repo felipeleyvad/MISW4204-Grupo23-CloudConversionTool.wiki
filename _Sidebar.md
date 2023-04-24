@@ -9,7 +9,7 @@
 * [Link video](https://youtu.be/TCcUyFzf4UM)
 ----------
 ### Semana 3
-* [Entrega](Entrega2)
+* [Entrega](Entrega-Semana-3)
 * [Documento de Arquitectura](Documento-de-Arquitectura2)
 * [Análisis de capacidad](analisis-capacidad2)
 * [Análisis práctico: KLUVIN APTEEKKI](Análisis-práctico)
