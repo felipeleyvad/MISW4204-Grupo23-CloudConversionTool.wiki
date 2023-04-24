@@ -6,6 +6,7 @@
 * [Documento de Arquitectura](Documento-de-Arquitectura)
 * [Colección Postman](Coleccion-Postman)
 * [Análisis de capacidad](analisis-capacidad)
+----------
 ### Semana 3
 * [Entrega](Entrega2)
 * [Documento de Arquitectura](Documento-de-Arquitectura2)
