@@ -6,12 +6,11 @@
 * [Documento de Arquitectura](Documento-de-Arquitectura)
 * [Colección Postman](Coleccion-Postman)
 * [Análisis de capacidad](analisis-capacidad)
+* [Link video](https://youtu.be/TCcUyFzf4UM)
 ----------
 ### Semana 3
 * [Entrega](Entrega2)
 * [Documento de Arquitectura](Documento-de-Arquitectura2)
 * [Análisis de capacidad](analisis-capacidad2)
 * [Análisis práctico: KLUVIN APTEEKKI](Análisis-práctico)
-----------
-### Sustentación
-* [Link video](https://youtu.be/TCcUyFzf4UM)
+* [Link video](https://youtu.be/H7a9PxoIzNs)
