@@ -6,7 +6,11 @@
 * [Documento de Arquitectura](Documento-de-Arquitectura)
 * [Colección Postman](Coleccion-Postman)
 * [Análisis de capacidad](analisis-capacidad)
-* [Readme](Readme)
+### Semana 2
+* [Entrega](Entrega2)
+* [Documento de Arquitectura](Documento-de-Arquitectura2)
+* [Colección Postman](Coleccion-Postman2)
+* [Análisis de capacidad](analisis-capacidad2)
 ----------
 ### Sustentación
 * [Link video](https://youtu.be/TCcUyFzf4UM)
