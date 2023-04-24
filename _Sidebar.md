@@ -1,12 +1,12 @@
 ### Home
 * [Integrantes](https://github.com/felipeleyvad/MISW4204-Grupo23-CloudConversionTool/wiki#integrantes)
 ----------
-### Semana 1
+### Semana 2
 * [Entrega](Entrega)
 * [Documento de Arquitectura](Documento-de-Arquitectura)
 * [Colección Postman](Coleccion-Postman)
 * [Análisis de capacidad](analisis-capacidad)
-### Semana 2
+### Semana 3
 * [Entrega](Entrega2)
 * [Documento de Arquitectura](Documento-de-Arquitectura2)
 * [Análisis de capacidad](analisis-capacidad2)
