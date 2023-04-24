@@ -10,6 +10,7 @@
 * [Entrega](Entrega2)
 * [Documento de Arquitectura](Documento-de-Arquitectura2)
 * [Análisis de capacidad](analisis-capacidad2)
+* [Análisis práctico: KLUVIN APTEEKKI](analisi-practico)
 ----------
 ### Sustentación
 * [Link video](https://youtu.be/TCcUyFzf4UM)
