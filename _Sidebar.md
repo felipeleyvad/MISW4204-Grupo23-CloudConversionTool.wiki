@@ -19,3 +19,4 @@
 * [Entrega](Entrega-Semana-5)
 * [Documento de Arquitectura](Documento-de-Arquitectura5)
 * [Análisis de capacidad](analisis-capacidad5)
+* [Link video](https://youtu.be/NhwFAAnGfFo)
