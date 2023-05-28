@@ -29,7 +29,7 @@
 ----------
 ### Semana 8
 * [Entrega](Entrega-Semana-8)
-* [Documento de Arquitectura](Documento-de-Arquitectura6)
-* [Análisis de capacidad](analisis-capacidad6)
-* [Link video](https://youtu.be/BUBZ5QFvlhM)
+* [Documento de Arquitectura]()
+* [Análisis de capacidad]()
+* [Link video]()
 ----------
