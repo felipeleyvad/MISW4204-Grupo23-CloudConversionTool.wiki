@@ -31,5 +31,5 @@
 * [Entrega](Entrega-Semana-8)
 * [Documento de Arquitectura](Documento-de-Arquitectura8)
 * [Análisis de capacidad](analisis-capacidad8)
-* [Link video]()
+* [Link video](https://youtu.be/qmQdgNp3XFw)
 ----------
